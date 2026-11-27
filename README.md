@@ -1,16 +1,20 @@
-## Hi there 👋
+## Всех приветствую! 👋
 
-<!--
-**Yurazinch/Yurazinch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Меня зовут Юрий.
 
-Here are some ideas to get you started:
+Разрабатываю, сопровождаю и оптимизирую веб-сайты с 2016 года.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Мои навыки:
+
+* Вёрстка веб-страниц, в том числе мобильная и адаптивная.
+* Работа с системой контроля версий и совместная разработка.
+* Решение алгоритмических задач и создание интерактивности.
+* Разработка интерфейсов с использованием библиотек Livewire, Alpine, React.
+* Понимание клиент-серверного взаимодействия и обмена данными через API.
+* Разработка бэкэнда с помощью библиотеки Laravel.
+
+## Среда разработки:
+
+* WAMP
+* LAMP
+
